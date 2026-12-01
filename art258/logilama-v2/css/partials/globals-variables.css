@@ -1,0 +1,52 @@
+/* GLOBAL VARIABLES */
+:root {
+
+
+    /* Premitives */
+    --color-purple-light: #C9BAFF;
+
+
+    /* MAIN UI COLORS */
+    --body-background: var(--color-purple-light);
+    --body-text-color: #222;
+
+
+    /* LINK (COLORS) */
+    --link-color: #ffffff;
+
+
+    /* LINK HOVER (COLORS) */
+    --link-hover-color: #C9BAFF;
+
+
+    /* TYPOGRAPHY */
+    --body-font-family: 'Inter', 'Gotham A', 'Gotham B', sans-serif;
+    --heading-font-family: 'Inter', 'Futura PT', sans-serif;
+
+
+    /* SIZING UNITS */
+    --unit-extrasmall: 0.5rem;
+    --unit-small: 1rem;
+    --unit-medium: 1.5rem;
+    --unit-large: 2rem;
+    --unit-xlarge: 3rem;
+
+    /* SITE STRUCTURE COLORS */
+    --site-header-background-color: #ffffff;
+    --site-header-text-color: #000;
+    --site-header-block-padding: var(--unit-medium);
+
+    --site-footer-background-color: var(--color-purple-light);
+    --site-footer-text-color: #000;
+
+    --sitenav-drawer-menu-background-color: var(--color-purple-light);
+    --sitenav-drawer-menu-text-color: #000;
+
+
+
+    /* BOARDER RADIUS VARIABLE */
+
+    --border-radius: 40px;
+
+
+}
